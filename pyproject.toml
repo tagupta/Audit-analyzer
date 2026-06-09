@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sol-audit-analyzer"
+version = "1.0.0"
+description = "Automated Solidity security audit report generator — parses findings, cross-references source code, detects duplicates, and outputs structured analysis reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Tanu Gupta"},
+]
+keywords = ["solidity", "security", "audit", "smart-contracts", "defi", "blockchain"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+sol-audit-analyzer = "sol_audit_analyzer.cli:main"
+
+[project.urls]
+Repository = "https://github.com/tanugupta/sol-audit-analyzer"
+
+[tool.setuptools.packages.find]
+include = ["sol_audit_analyzer*"]
